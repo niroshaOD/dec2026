@@ -25,3 +25,10 @@ their_list=[100,200,300]
 print(list(zip(my_list,your_list,their_list)))
 #map and reduce for tomorrow
 #and a new comment
+
+#reduce
+from functool import reduce
+def accumulator(acc, item):
+    print(acc, item)
+    return acc + item
+print(reduce(accumilator,my_list,0))
