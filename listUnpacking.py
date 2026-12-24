@@ -21,4 +21,5 @@ print("Tuple unpacking:", x, y, rest)
 #zip
 my_list=[1,2,3]
 your_list=(10,20,30)
-print(list(zip(my_list,your_list)))
+their_list=[100,200,300]
+print(list(zip(my_list,your_list,their_list)))
