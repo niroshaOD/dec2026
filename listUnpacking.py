@@ -16,3 +16,9 @@ print("last:", last)
 # 3. Unpacking works with tuples and strings too (any iterable)
 x, y, *rest = ('apple', 'banana', 'cherry', 'date')
 print("Tuple unpacking:", x, y, rest)
+
+
+#zip
+my_list=[1,2,3]
+your_list=(10,20,30)
+print(list(zip(my_list,your_list)))
